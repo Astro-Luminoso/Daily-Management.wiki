@@ -1,8 +1,4 @@
-# 🚀 [기능명] API 명세서
-
-[기능에 대한 간단한 설명 (예: 회원가입을 처리하고 사용자 고유 ID를 반환합니다.)]
-
-## 1. 기본 정보
+## 1. INFO
 | 항목 | 내용 |
 | :--- | :--- |
 | **Method** | `GET` |
@@ -10,7 +6,7 @@
 
 ---
 
-## 2. 요청 (Request)
+## 2. Request
 
 ### 🔹 Headers
 | Key | Value | 필수 | 설명 |
@@ -25,10 +21,17 @@ No Path / Query parameters Required.
 
 No Request Body Required
 
-### 🔹 Request Body
+## 3. Response
 #### Success<br />Status Code: `200 OK`
-#### Response Body
-##### 1. No Tuples in Entity
+
+### 🔹 Headers
+| Key | Value | 필수 | 설명 |
+| :--- | :--- | :--- | :--- |
+| `Content-Type` | `application/json` | ✅ | 데이터 타입 |
+
+### 🔹 Response Body
+
+#### 1. No Tuples in Entity
 ```json
 [] 
 ```
