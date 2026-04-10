@@ -44,3 +44,18 @@ No Request Body Required
     }
 ]
 ```
+
+#### Error
+API Will not response any client errors for this request.
+
+
+
+
+
+
+
+-- END OF DOCUMENTATION --
+
+
+
+
