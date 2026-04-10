@@ -54,9 +54,9 @@
 #### Error
 
 
-| Status | Description | 설명 |
+| Status | Status Detail | 설명 |
 | :--- | :--- | :--- |
 | `403` | Forbidden | 비밀번호 오류 |
-| `404`| Bad Request | 존재하지 않는 일정 아이디 |
+| `404`| Not Found | 존재하지 않는 일정 아이디 |
 
 -- END OF DOCUMENTATION --
