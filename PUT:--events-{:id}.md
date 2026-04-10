@@ -44,9 +44,11 @@
 ### 🔹 Response Body
 ```json
 {
-    "title": "Event Title", 
-    "description": "Event Description", 
-    "author": "Name of Author", 
+    "id": 2,
+    "title": "일정 제목",
+    "description": "일정 내용",
+    "author": "작성자 이름",
+    "date": "20260401"
 }
 ```
 
