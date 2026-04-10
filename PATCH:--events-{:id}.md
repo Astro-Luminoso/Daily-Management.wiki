@@ -1,7 +1,7 @@
 ## 1. INFO
 | 항목 | 내용 |
 | :--- | :--- |
-| **Method** | `PUT` |
+| **Method** | `PATCH` |
 | **Endpoint** | `/events/{:id}` |
 
 - 일정의 제목과 작성자 정보 변경
