@@ -25,9 +25,9 @@ No Request Body Required
 #### Success<br />Status Code: `200 OK`
 
 ### 🔹 Headers
-| Key | Value | 필수 | 설명 |
+| Key | Value | 설명 |
 | :--- | :--- | :--- | :--- |
-| `Content-Type` | `application/json` | ✅ | 데이터 타입 |
+| `Content-Type` | `application/json` | 데이터 타입 |
 
 ### 🔹 Response Body
 
@@ -44,7 +44,7 @@ No Request Body Required
         "description": "Event Description", 
         "author": "Name of Author", 
         "date": "20260401",
-    }
+    }, ...
 ]
 ```
 
