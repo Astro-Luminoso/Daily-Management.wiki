@@ -15,11 +15,11 @@
 
 ### 🔹 Path / Query Parameters
 
-No Path / Query parameters Required.
+요구사항 없음
 
 ### 🔹 Request Body
 
-No Request Body Required
+요구사항 없음
 
 ## 3. Response
 #### Success<br />Status Code: `200 OK`
@@ -31,7 +31,7 @@ No Request Body Required
 
 ### 🔹 Response Body
 
-#### 1. No Tuples in Entity
+#### 1. DB 테이블에 데이터가 없는 경우
 ```json
 [] 
 ```
@@ -44,18 +44,12 @@ No Request Body Required
         "description": "Event Description", 
         "author": "Name of Author", 
         "date": "20260401",
-    }, ...
+    }, 
 ]
 ```
 
 #### Error
-API Will not response any client errors for this request.
-
-
-
-
-
-
+해당 요청에 대한 클라이언트 에러는 없음.
 
 -- END OF DOCUMENTATION --
 
