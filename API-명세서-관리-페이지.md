@@ -2,7 +2,7 @@
 
 [GET: /events](https://github.com/Astro-Luminoso/Daily-Management/wiki/GET:--events)
 
-[POST: /events](https://github.com/Astro-Luminoso/Daily-Management.wiki.git)
+[POST: /events](https://github.com/Astro-Luminoso/Daily-Management/wiki/POST:--events)
 
 [PUT: /events/{:id}]()
 
