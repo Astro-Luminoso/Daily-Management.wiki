@@ -6,4 +6,4 @@
 
 [PUT: /events/{:id}]()
 
-[DELETE: /events/{:id}]()
+[DELETE: /events/{:id}](https://github.com/Astro-Luminoso/Daily-Management.wiki.git)
