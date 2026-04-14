@@ -26,7 +26,7 @@
 
 ### 🔹 Headers
 | Key | Value | 설명 |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | `Content-Type` | `application/json` | 데이터 타입 |
 
 ### 🔹 Response Body
