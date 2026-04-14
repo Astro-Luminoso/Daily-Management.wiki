@@ -33,19 +33,23 @@
 
 #### 1. DB 테이블에 데이터가 없는 경우 혹은 존재하지 않는 작성자를 쿼리로 받은 경우
 ```json
-[] 
+{
+    "eventList": [] 
+}
 ```
 ##### 2. Else
 ```json
-[
-    {
-        "id": 1,
-        "title": "Event Title", 
-        "description": "Event Description", 
-        "author": "Name of Author", 
-        "date": "20260401",
-    }, 
-]
+{
+    "eventList": [
+        {
+            "id": 1,
+            "title": "Event Title", 
+            "description": "Event Description", 
+            "author": "Name of Author", 
+            "date": "20260401",
+        }, 
+    ]
+}
 ```
 
 #### Error
