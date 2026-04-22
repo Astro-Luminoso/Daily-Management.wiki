@@ -4,6 +4,7 @@
 | **Method** | `POST` |
 | **Endpoint** | `/events` |
 
+#### 설명
 - 신규 일정 등록
 
 ---
